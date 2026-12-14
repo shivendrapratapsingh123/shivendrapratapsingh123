@@ -10,7 +10,7 @@ Shivendra is an **AI Engineer** with **2.2 years** of experience in Agentic AI, 
 💻 **Core Technical Skills:**  
 Agentic AI, Generative AI, Machine Learning, Python, LangChain, AWS (Bedrock, Lambda, SageMaker), FastAPI, REST APIs, Backend Engineering, SQL, C++, React, Node.js, MongoDB, DSA, Git, and more.
 
-📬 **Feel free to connect** with him to discuss AI, software engineering, or innovative technology projects: shiv@gmail.com
+📬 **Feel free to connect** with him to discuss AI, software engineering, or innovative technology projects: shivendra.sp.965@gmail.com
 
 
 ## 🌐 Connect with him
@@ -18,7 +18,7 @@ Agentic AI, Generative AI, Machine Learning, Python, LangChain, AWS (Bedrock, La
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivendra-pratap-singh-sps/)  
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000.svg?logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/kspsg11/)  
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksForGeeks-%230077B5.svg?logo=GeeksForGeeks&logoColor=green)](https://auth.geeksforgeeks.org/user/kspsg11/practice/)  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/shivendra_.gurjar)  
+
 
 ---
 
