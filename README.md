@@ -1,19 +1,26 @@
-# Hi I am shivendra👋 
- an **AI Engineer** with **2.2 years** of experience in Agentic AI, Generative AI, Machine Learning, and Backend Engineering, building scalable AI-powered systems for insurance, financial, and healthcare domains.
+# Hi, I'm Shivendra 👋
 
-🎓 I holds a B.Tech in Computer Science & Engineering from NIT Agartala.  
-🧠 In his current role at **Genpact**, he builds enterprise **Agentic RAG** systems and LLM applications on **AWS Bedrock**, develops document-intelligence platforms using Python, FastAPI, AWS Lambda, and Step Functions, and works on **LLM fine-tuning (QLoRA)**, RAG evaluation, and observability. Previously, he worked as a Software Engineer Intern in AI/ML.  
-📜 He is a Databricks Certified Data Engineer Professional and an AWS Certified AI Practitioner.  
+An **AI Engineer** with **2.2 years of experience** in Agentic AI, Generative AI, Machine Learning, and Backend Engineering, building scalable AI-powered systems across insurance, financial, and healthcare domains.
 
-🚀passionate about solving complex problems and actively exploring opportunities in **Agentic AI, Generative AI/ML, and Backend Engineering**.  
+🎓 Holds a **B.Tech in Computer Science & Engineering from NIT Agartala**.
 
-💻 **Core Technical Skills:**  
+🧠 Currently working at **Genpact**, where he builds enterprise **Agentic RAG systems and LLM applications** on AWS Bedrock, develops document-intelligence platforms using Python, FastAPI, AWS Lambda, and Step Functions, and works on **LLM fine-tuning (QLoRA), RAG evaluation, and observability**. Previously, he worked as a Software Engineer Intern in AI/ML.
+
+📜 **Certifications:** Databricks Certified Data Engineer Professional | AWS Certified AI Practitioner.
+
+🚀 Passionate about solving complex problems and actively exploring opportunities in **Agentic AI, Generative AI/ML, and Backend Engineering**.
+
+💻 **Core Technical Skills:**
+
 Agentic AI, Generative AI, Machine Learning, Python, LangChain, AWS (Bedrock, Lambda, SageMaker), FastAPI, REST APIs, Backend Engineering, SQL, C++, React, Node.js, MongoDB, DSA, Git, and more.
 
-📬 **Feel free to connect** with him to discuss AI, software engineering, or innovative technology projects: shivendra.sp.965@gmail.com
+📬 **Get in Touch**
 
+Feel free to connect with Shivendra to discuss AI, software engineering, or innovative technology projects.
 
-## 🌐 Connect with him
+**Email:** shivendra.sp.965@gmail.com
+
+## 🌐 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivendra-pratap-singh-sps/)  
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000.svg?logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/kspsg11/)  
